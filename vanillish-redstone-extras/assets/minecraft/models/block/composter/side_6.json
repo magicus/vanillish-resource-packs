@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/composter",
+  "textures": {
+    "side": "block/composter/side_6",
+    "particle": "block/composter/side_6"
+  }
+}

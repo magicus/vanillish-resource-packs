@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "bottom=false": {
+      "model": "minecraft:block/scaffolding_stable"
+    },
+    "bottom=true,distance=0": {
+      "model": "minecraft:block/scaffolding/unstable/0"
+    },
+    "bottom=true,distance=1": {
+      "model": "minecraft:block/scaffolding/unstable/1"
+    },
+    "bottom=true,distance=2": {
+      "model": "minecraft:block/scaffolding/unstable/2"
+    },
+    "bottom=true,distance=3": {
+      "model": "minecraft:block/scaffolding/unstable/3"
+    },
+    "bottom=true,distance=4": {
+      "model": "minecraft:block/scaffolding/unstable/4"
+    },
+    "bottom=true,distance=5": {
+      "model": "minecraft:block/scaffolding/unstable/5"
+    },
+    "bottom=true,distance=6": {
+      "model": "minecraft:block/scaffolding/unstable/6"
+    },
+    "bottom=true,distance=7": {
+      "model": "minecraft:block/scaffolding/unstable/0"
+    }
+  }
+}

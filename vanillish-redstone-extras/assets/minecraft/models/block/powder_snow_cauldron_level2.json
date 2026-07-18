@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/template_cauldron_level2",
+  "textures": {
+    "bottom": "minecraft:block/cauldron_bottom",
+    "content": "minecraft:block/powder_snow",
+    "inside": "minecraft:block/cauldron_inner",
+    "particle": "minecraft:block/cauldron/powder_snow/side_2",
+    "side": "minecraft:block/cauldron/powder_snow/side_2",
+    "top": "minecraft:block/cauldron/powder_snow/top_2"
+  }
+}

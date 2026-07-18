@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/template_cauldron_full",
+  "textures": {
+    "bottom": "minecraft:block/cauldron_bottom",
+    "content": "minecraft:block/lava_still",
+    "inside": "minecraft:block/cauldron_inner",
+    "particle": "minecraft:block/cauldron/lava/side",
+    "side": "minecraft:block/cauldron/lava/side",
+    "top": "minecraft:block/cauldron/lava/top"
+  }
+}

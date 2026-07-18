@@ -1,0 +1,22 @@
+{
+  "multipart": [
+    { "when": { "level": "0" }, "apply": { "model": "minecraft:block/composter/side_0" } },
+    { "when": { "level": "1" }, "apply": { "model": "minecraft:block/composter/side_1" } },
+    { "when": { "level": "2" }, "apply": { "model": "minecraft:block/composter/side_2" } },
+    { "when": { "level": "3" }, "apply": { "model": "minecraft:block/composter/side_3" } },
+    { "when": { "level": "4" }, "apply": { "model": "minecraft:block/composter/side_4" } },
+    { "when": { "level": "5" }, "apply": { "model": "minecraft:block/composter/side_5" } },
+    { "when": { "level": "6" }, "apply": { "model": "minecraft:block/composter/side_6" } },
+    { "when": { "level": "7" }, "apply": { "model": "minecraft:block/composter/side_7" } },
+    { "when": { "level": "8" }, "apply": { "model": "minecraft:block/composter/side_8" } },
+
+    { "when": { "level": "1" }, "apply": { "model": "minecraft:block/composter_contents1" } },
+    { "when": { "level": "2" }, "apply": { "model": "minecraft:block/composter_contents2" } },
+    { "when": { "level": "3" }, "apply": { "model": "minecraft:block/composter_contents3" } },
+    { "when": { "level": "4" }, "apply": { "model": "minecraft:block/composter_contents4" } },
+    { "when": { "level": "5" }, "apply": { "model": "minecraft:block/composter_contents5" } },
+    { "when": { "level": "6" }, "apply": { "model": "minecraft:block/composter_contents6" } },
+    { "when": { "level": "7" }, "apply": { "model": "minecraft:block/composter_contents7" } },
+    { "when": { "level": "8" }, "apply": { "model": "minecraft:block/composter_contents_ready" } }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/scaffolding_unstable",
+  "textures": {
+    "side": "block/scaffolding/side_1"
+  }
+}

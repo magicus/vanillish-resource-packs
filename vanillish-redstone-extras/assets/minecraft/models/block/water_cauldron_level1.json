@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/template_cauldron_level1",
+  "textures": {
+    "bottom": "minecraft:block/cauldron_bottom",
+    "content": "minecraft:block/water_still",
+    "inside": "minecraft:block/cauldron_inner",
+    "particle": "minecraft:block/cauldron/water/side_1",
+    "side": "minecraft:block/cauldron/water/side_1",
+    "top": "minecraft:block/cauldron/water/top_1"
+  }
+}
